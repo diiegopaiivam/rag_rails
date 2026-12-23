@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    Ascii85 (2.0.1)
+    Ascii85 (3.0.0)
     actioncable (7.2.4)
       actionpack (= 7.2.4)
       activesupport (= 7.2.4)
@@ -184,8 +184,8 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    pdf-reader (2.16.0)
-      Ascii85 (>= 1.0, < 3.0, != 2.0.0)
+    pdf-reader (2.17.0)
+      Ascii85 (>= 1.0, < 4.0, != 2.0.0)
       afm (>= 0.2.1, < 2)
       hashery (~> 2.0)
       ttfunk
@@ -337,7 +337,7 @@ DEPENDENCIES
   debug
   grape (~> 4.1)
   neighbor (~> 1.2)
-  pdf-reader (~> 2.16)
+  pdf-reader (~> 2.17)
   pg (~> 1.1)
   pgvector (~> 0.3.3)
   puma (>= 5.0)

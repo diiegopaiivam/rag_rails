@@ -42,7 +42,7 @@ end
 
 
 
-gem "pdf-reader", "~> 2.16"
+gem "pdf-reader", "~> 2.17"
 gem "neighbor", "~> 1.2"
 gem "pgvector", "~> 0.3.3"
 gem "sidekiq", "~> 8.0"
